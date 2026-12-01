@@ -1,11 +1,11 @@
-# SM64 on Roblox (Luau) (Blinear UPD)
+# SM64 on Roblox (Luau) (Showfloor)
 
 Super Mario 64 (US) running in Roblox Studio as a pure Luau program: the game logic is a Luau port of the
 [n64decomp](https://github.com/n64decomp/sm64) decompilation, drawn on the client as MeshParts, with
 the sound played from files you render yourself.
 
 **This repository contains no game assets and no ROM.** You strictly need your own legally obtained copy of the
-US version of Super Mario 64 (`.z64`, 8 MB). Nothing is hosted or distributed: you build the place on your own computer.
+US version of Super Mario 64 (`.z64`, 8 MB). Nothing is hosted or distributed: you build the place on your own computer. Reinforced JP (‘n64’?)
 
 This is an unofficial fan project, not affiliated with or endorsed by Nintendo or Roblox. Super Mario 64 is a
 trademark and copyright of Nintendo.
